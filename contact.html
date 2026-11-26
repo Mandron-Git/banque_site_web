@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez l'équipe NOVA et donnez votre avis sur notre banque étudiante.">
+    <title>Contact &amp; Avis - NOVA</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link id="themeCss" rel="stylesheet" href="css/style.css">
+    <script src="js/theme.js"></script>
+</head>
+
+<body id="top">
+
+    <!-- Header -->
+    <header class="site-header">
+        <a href="#navOverlay" class="btn-white">Menu</a>
+    </header>
+
+    <!-- Menu -->
+    <div class="nav-overlay" id="navOverlay">
+        <div class="overlay-top">
+            <a href="#top" class="btn-white">Fermer</a>
+        </div>
+        <nav aria-label="Navigation principale">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="index.html#hero" class="nav-link"><span><span
+                                class="nav-number">01</span>NOVA, ta thune, tes règles</span><span>→</span></a></li>
+                <li class="nav-item"><a href="index.html#features" class="nav-link"><span><span
+                                class="nav-number">02</span>Pourquoi NOVA ?</span><span>→</span></a></li>
+                <li class="nav-item"><a href="index.html#offers" class="nav-link"><span><span
+                                class="nav-number">03</span>Nos offres (Zen, Globe, Work)</span><span>→</span></a></li>
+                <li class="nav-item"><a href="index.html#reviews" class="nav-link"><span><span
+                                class="nav-number">04</span>Avis étudiants</span><span>→</span></a></li>
+                <li class="nav-item"><a href="index.html#community" class="nav-link"><span><span
+                                class="nav-number">05</span>Rejoins la communauté</span><span>→</span></a></li>
+            </ul>
+        </nav>
+        <div class="overlay-footer">
+            <a href="#top" class="btn-gradient" onclick="switchTheme()">Changer de thème</a>
+            <div class="secondary-links">
+                <a href="contact.html">Contact</a>
+                <a href="faq.html">FAQ</a>
+                <a href="mentions-legales.html">Mentions légales</a>
+                <a href="confidentialite.html">Politique de confidentialité</a>
+                <a href="sources.html">Sources</a>
+            </div>
+        </div>
+    </div>
+
+    <main class="page-container">
+        <h1 class="section-title">Contact &amp; Ton avis sur NOVA</h1>
+
+        <div class="flex-row">
+            <section class="flex-col white-card">
+                <h2>Formulaire d'avis</h2>
+                <form action="mailto:romane.campo@etu.univ-amu.fr" method="post" enctype="text/plain">
+                    <div class="form-group">
+                        <label for="userName">Nom et prénom *</label>
+                        <input type="text" id="userName" name="Nom" class="form-input"
+                            placeholder="Ex. : Martin Nevot" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="userEmail">Adresse e-mail *</label>
+                        <input type="email" id="userEmail" name="Email" class="form-input"
+                            placeholder="martin.nevot@etu.univ-amu.fr" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topicSelect">Sujet *</label>
+                        <select id="topicSelect" name="Sujet" class="form-input" required>
+                            <option value="">-- Choisis un sujet --</option>
+                            <option value="Avis sur le site">Donner mon avis sur le site</option>
+                            <option value="Offre ZEN">Banque</option>
+                            <option value="Offre GLOBE">Offre</option>
+                            <option value="Offre WORK">Fonctionnement</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="userRating">Note globale (1 à 5) *</label>
+                        <input type="number" id="userRating" name="Note" class="form-input" min="1" max="5" value="5"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="userMessage">Ton avis ou ta question *</label>
+                        <textarea id="userMessage" name="Message" class="form-input" rows="4"
+                            placeholder="Écris ton message ici..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-dark">Envoyer par e-mail</button>
+                </form>
+            </section>
+
+            <aside class="flex-col white-card">
+                <h2>Nos locaux</h2>
+                <address>
+                    <strong>Département Informatique</strong><br>
+                    IUT d'Aix-Marseille<br>
+                    413 Avenue Gaston Berger<br>
+                    13625 Aix-en-Provence, France
+                </address>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-links">
+            <a href="index.html">Accueil</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQ</a>
+            <a href="mentions-legales.html">Mentions légales</a>
+            <a href="confidentialite.html">Politique de confidentialité</a>
+        </div>
+        <p>© 2026 NOVA – Département Informatique, IUT d'Aix-Marseille.</p>
+    </footer>
+
+    <a href="#top" class="back-to-top" aria-label="Remonter en haut de la page">↑ Haut</a>
+</body>
+
+</html>

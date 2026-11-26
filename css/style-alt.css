@@ -1,0 +1,135 @@
+/* Style Alternatif */
+@import url("style.css");
+
+body {
+    background-color: #090d16;
+    color: #f1f5f9;
+    font-family: "Trebuchet MS", "Lucida Sans Unicode", sans-serif;
+}
+
+.site-header {
+    background-color: rgba(15, 23, 42, 0.9);
+    border-bottom: 1px solid rgba(139, 92, 246, 0.35);
+}
+
+.btn-white {
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    color: #ffffff;
+    border: 0;
+    -webkit-box-shadow: 0 4px 15px rgba(236, 72, 153, 0.4);
+    box-shadow: 0 4px 15px rgba(236, 72, 153, 0.4);
+}
+
+.btn-white:hover {
+    background: #ffffff;
+    color: #090d16;
+}
+
+.section-block {
+    border-bottom-color: #1e293b;
+}
+
+.section-title {
+    color: #ffffff;
+    text-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
+}
+
+.hero-right {
+    color: #cbd5e1;
+}
+
+.white-card,
+details.faq-box {
+    background-color: #111827;
+    color: #f8fafc;
+    border: 1px solid #7c3aed;
+    -webkit-box-shadow: 0 10px 30px rgba(124, 58, 237, 0.15);
+    box-shadow: 0 10px 30px rgba(124, 58, 237, 0.15);
+}
+
+.offer-top {
+    background: linear-gradient(180deg, #1e1b4b, #111827);
+    color: #f472b6;
+}
+
+.white-card ul,
+details.faq-box p {
+    color: #cbd5e1;
+}
+
+.grey-box {
+    background-color: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+}
+
+.form-input {
+    background-color: #1e293b;
+    border-color: #475569;
+    color: #ffffff;
+}
+
+.form-input:focus {
+    background-color: #0f172a;
+    border-color: #ec4899;
+}
+
+.site-footer {
+    background-color: #050810;
+    border-top: 1px solid #1e293b;
+    color: #94a3b8;
+}
+
+.footer-links a {
+    color: #f472b6;
+}
+
+.back-to-top {
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+}
+
+/* Rend visibles les titres des questions FAQ, les labels du formulaire et les liens en mode sombre */
+details.faq-box summary,
+.form-group label {
+    color: #f8fafc;
+}
+
+details.faq-box summary:hover {
+    color: #f472b6;
+}
+
+.white-card a,
+details.faq-box a {
+    color: #38bdf8;
+}
+
+/* Modification de la disposition et de la géométrie pour le thème alternatif */
+.flex-row {
+    flex-direction: row-reverse;
+}
+
+.white-card,
+.faq-box,
+.carousel-viewport {
+    border-radius: 4px;
+    border-left: 4px solid #06b6d4;
+}
+
+.btn-white,
+.btn-dark,
+.btn-gradient {
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.section-title {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+@media screen and (max-width: 768px) {
+    .flex-row {
+        flex-direction: column;
+    }
+}

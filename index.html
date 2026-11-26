@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NOVA, la banque étudiante : gestion de budget, paiements sans frais à l'étranger et mode freelance.">
+    <title>Banque étudiante</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link id="themeCss" rel="stylesheet" href="css/style.css">
+    <script src="js/theme.js"></script>
+
+    <!-- Réseaux sociaux -->
+    <meta property="og:title" content="Banque étudiante">
+    <meta property="og:description" content="Ta thune, tes règles : gère ton budget étudiant simplement avec NOVA.">
+    <meta property="og:type" content="website">
+
+    <!-- Référencement local -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FinancialService",
+      "name": "NOVA Banque Étudiante",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "413 Avenue Gaston Berger",
+        "addressLocality": "Aix-en-Provence",
+        "postalCode": "13625",
+        "addressCountry": "FR"
+      }
+    }
+    </script>
+</head>
+
+<body id="top">
+
+    <!-- En-tête -->
+    <header class="site-header">
+        <a href="#navOverlay" class="btn-white">Menu</a>
+    </header>
+
+    <!-- Menu plein écran -->
+    <div class="nav-overlay" id="navOverlay">
+        <div class="overlay-top">
+            <a href="#top" class="btn-white">Fermer</a>
+        </div>
+
+        <nav aria-label="Navigation principale">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#hero" class="nav-link"><span class="nav-number">01</span>NOVA, ta thune, tes règles<span>→</span></a></li>
+                <li class="nav-item"><a href="#features" class="nav-link"><span class="nav-number">02</span>Pourquoi NOVA ?<span>→</span></a></li>
+                <li class="nav-item"><a href="#offers" class="nav-link"><span class="nav-number">03</span>Nos offres (Zen, Globe, Work)<span>→</span></a></li>
+                <li class="nav-item"><a href="#reviews" class="nav-link"><span class="nav-number">04</span>Avis étudiants<span>→</span></a></li>
+                <li class="nav-item"><a href="#community" class="nav-link"><span class="nav-number">05</span>Rejoins la communauté<span>→</span></a></li>
+            </ul>
+        </nav>
+
+        <div class="overlay-footer">
+            <a href="#top" class="btn-gradient" onclick="switchTheme()">Changer de thème</a>
+            <div class="secondary-links">
+                <a href="contact.html">Contact</a>
+                <a href="faq.html">FAQ</a>
+                <a href="mentions-legales.html">Mentions légales</a>
+                <a href="confidentialite.html">Politique de confidentialité</a>
+                <a href="sources.html">Sources</a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Section 01 : Hero -->
+        <section id="hero" class="section-block">
+            <h1 class="section-title">NOVA, ta thune, tes règles !</h1>
+            <div class="flex-row">
+                <div class="flex-col">
+                    <img src="img/carte_credit.avif" alt="Application mobile NOVA et carte bancaire étudiante" class="section-img">
+                </div>
+                <div class="flex-col hero-right">
+                    <p>Gère ton argent simplement depuis ton smartphone. Zéro frais cachés, virements instantanés et outils pensés pour la vie étudiante.</p>
+                    <div class="center-text"><a href="#features" class="btn-white">Découvrir</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 02 : Fonctionnalités -->
+        <section id="features" class="section-block">
+            <h2 class="section-title">Pourquoi NOVA est faite pour toi ?</h2>
+            <div class="flex-row">
+                <article class="flex-col center-text">
+                    <img src="img/meteo_budget2.jpeg" alt="Illustration de la gestion de budget" class="feature-img" loading="lazy">
+                    <h3>Gestion de budget</h3>
+                    <p>Catégorise tes virements automatiquement.</p>
+                </article>
+                <article class="flex-col center-text">
+                    <img src="img/globe2.jpeg" alt="Illustration du paiement sans frais à l'étranger" class="feature-img" loading="lazy">
+                    <h3>Paiement sans frais à l'étranger</h3>
+                    <p>Paye en devise au taux réel, sans commissions cachées.</p>
+                </article>
+                <article class="flex-col center-text">
+                    <img src="img/freelance2.jpeg" alt="Illustration de la séparation compte pro et perso" class="feature-img" loading="lazy">
+                    <h3>Mode freelance</h3>
+                    <p>Ton argent perso est séparé automatiquement de ton argent pro.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Section 03 : Offres -->
+        <section id="offers" class="section-block">
+            <h2 class="section-title">Nos offres selon tes besoins !</h2>
+            <div class="flex-row">
+                <div class="flex-col">
+                    <article class="white-card">
+                        <div class="offer-top">
+                            <img src="img/zen2.jpeg" alt="Carte bancaire Offre ZEN" class="offer-image" loading="lazy">
+                            <h3>Offre ZEN</h3>
+                        </div>
+                        <ul>
+                            <li>Compte bancaire gratuit</li>
+                            <li>Zéro frais</li>
+                            <li>Météo budget : icônes Soleil, Nuage, Orage</li>
+                        </ul>
+                    </article>
+                    <p class="center-text"><strong>↓<br>Recommandé pour gérer son premier budget</strong></p>
+                </div>
+
+                <div class="flex-col">
+                    <article class="white-card">
+                        <div class="offer-top">
+                            <img src="img/globe.jpeg" alt="Carte bancaire Offre GLOBE" class="offer-image" loading="lazy">
+                            <h3>Offre GLOBE</h3>
+                        </div>
+                        <ul>
+                            <li>Paiement illimité à l'étranger</li>
+                            <li>Assurances voyage</li>
+                            <li>Carte virtuelle</li>
+                        </ul>
+                    </article>
+                    <p class="center-text"><strong>↓<br>Recommandé pour des études à l'étranger</strong></p>
+                </div>
+
+                <div class="flex-col">
+                    <article class="white-card">
+                        <div class="offer-top">
+                            <img src="img/freelance_V2.png" alt="Carte bancaire Offre WORK" class="offer-image" loading="lazy">
+                            <h3>Offre WORK</h3>
+                        </div>
+                        <ul>
+                            <li>Sécurise l'argent URSSAF</li>
+                            <li>Factures PDF automatiques</li>
+                            <li>Tri Pro / Perso</li>
+                        </ul>
+                    </article>
+                    <p class="center-text"><strong>↓<br>Recommandé pour les étudiants freelances</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 04 : Avis -->
+        <section id="reviews" class="section-block">
+            <h2 class="section-title">La référence de la banque étudiante !</h2>
+            <p class="center-text"><strong>Plus de 2 millions d'étudiants nous font confiance, pourquoi pas toi ?</strong></p>
+
+            <div class="reviews-carousel">
+                <input type="radio" name="reviews-slider" id="slide-1" class="carousel-radio" checked>
+                <input type="radio" name="reviews-slider" id="slide-2" class="carousel-radio">
+                <input type="radio" name="reviews-slider" id="slide-3" class="carousel-radio">
+
+                <div class="carousel-viewport">
+                    <div class="carousel-track">
+                        <div class="carousel-slide">
+                            <label for="slide-3" class="carousel-arrow arrow-prev" title="Avis précédent">←</label>
+                            <img src="img/avis_applestore.png" alt="Note 4,8 sur 5 sur Apple Store" class="carousel-img" loading="lazy">
+                            <label for="slide-2" class="carousel-arrow arrow-next" title="Avis suivant">→</label>
+                        </div>
+
+                        <div class="carousel-slide">
+                            <label for="slide-1" class="carousel-arrow arrow-prev" title="Avis précédent">←</label>
+                            <img src="img/avis_trustpilot.png" alt="Note 4,6 sur 5 sur Trustpilot" class="carousel-img" loading="lazy">
+                            <label for="slide-3" class="carousel-arrow arrow-next" title="Avis suivant">→</label>
+                        </div>
+
+                        <div class="carousel-slide">
+                            <label for="slide-2" class="carousel-arrow arrow-prev" title="Avis précédent">←</label>
+                            <img src="img/avis_googlestore.png" alt="Note 4,7 sur 5 sur Play Store" class="carousel-img" loading="lazy">
+                            <label for="slide-1" class="carousel-arrow arrow-next" title="Avis suivant">→</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="center-text">
+                <p><strong>Plus de 5 millions de téléchargements et 4,5 / 5 en notation alors n'attends plus !</strong></p>
+                <p><a href="contact.html" class="btn-white">Ouvrir un compte</a></p>
+            </div>
+        </section>
+
+        <!-- Section 05 : Communauté -->
+        <section id="community" class="section-block">
+            <h2 class="section-title">Rejoins une vraie communauté d'étudiants !</h2>
+            <img src="img/groupe_etudiant_heureux.avif" alt="Groupe d'étudiants souriants utilisant NOVA" class="section-img" loading="lazy">
+            <div class="flex-row">
+                <div class="flex-col center-text">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn-white">Suis-nous sur Instagram @novabanque</a>
+                </div>
+                <div class="flex-col center-text">
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" class="btn-white">Suis-nous sur TikTok @novabanque</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="site-footer">
+        <div class="footer-links">
+            <a href="index.html">Accueil</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQ</a>
+            <a href="mentions-legales.html">Mentions légales</a>
+            <a href="confidentialite.html">Politique de confidentialité</a>
+        </div>
+        <p>© 2026 NOVA – Département Informatique, IUT d'Aix-Marseille, 413 Avenue Gaston Berger, 13625 Aix-en-Provence cedex 1.</p>
+    </footer>
+
+    <a href="#top" class="back-to-top" aria-label="Remonter en haut de la page">↑ Haut</a>
+</body>
+
+</html>
